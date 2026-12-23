@@ -1,0 +1,351 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1060" width="1600" height="1060" role="img" aria-label="NEO CPU block diagram" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs>
+<marker id="d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f3b48"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a57a8"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3f8a4a"/></marker>
+</defs>
+<rect width="1600" height="1060" rx="10" fill="#ffffff"/>
+<rect x="246" y="56" width="1160" height="62" rx="8" fill="#eef0f3" stroke="#6d7683" stroke-width="1.7"/>
+<rect x="36" y="158" width="190" height="168" rx="8" fill="#dcecf5" stroke="#3d7f9f" stroke-width="1.7"/>
+<rect x="36" y="342" width="190" height="334" rx="8" fill="#dcecf5" stroke="#3d7f9f" stroke-width="1.7"/>
+<rect x="246" y="158" width="146" height="302" rx="8" fill="#dcecf5" stroke="#3d7f9f" stroke-width="1.7"/>
+<rect x="432" y="158" width="134" height="584" rx="8" fill="#dcecf5" stroke="#3d7f9f" stroke-width="1.7"/>
+<rect x="640" y="158" width="144" height="584" rx="8" fill="#fbeccf" stroke="#b07a24" stroke-width="1.7"/>
+<rect x="820" y="158" width="566" height="128" rx="8" fill="#dde6f8" stroke="#4a69ac" stroke-width="1.7"/>
+<rect x="820" y="312" width="566" height="128" rx="8" fill="#dde6f8" stroke="#4a69ac" stroke-width="1.7"/>
+<rect x="820" y="456" width="566" height="180" rx="8" fill="#dff0df" stroke="#4b8a50" stroke-width="1.7"/>
+<rect x="820" y="650" width="566" height="104" rx="8" fill="#e9e0f5" stroke="#7a57a8" stroke-width="1.7"/>
+<rect x="820" y="782" width="566" height="108" rx="8" fill="#f7dfe7" stroke="#ad4e70" stroke-width="1.7"/>
+<rect x="404" y="158" width="13" height="302" fill="#ffffff" stroke="#1d2733" stroke-width="1.9"/>
+<rect x="796" y="158" width="13" height="732" fill="#ffffff" stroke="#1d2733" stroke-width="1.9"/>
+<rect x="977" y="158" width="13" height="732" fill="#ffffff" stroke="#1d2733" stroke-width="1.9"/>
+<rect x="1111" y="158" width="13" height="732" fill="#ffffff" stroke="#1d2733" stroke-width="1.9"/>
+<rect x="1398" y="158" width="13" height="732" fill="#ffffff" stroke="#1d2733" stroke-width="1.9"/>
+<text x="131.0" y="30" font-size="18" font-weight="700" text-anchor="middle" fill="#4a5563">Predict</text>
+<line x1="36" y1="41" x2="226" y2="41" stroke="#b9c1cb" stroke-width="2"/>
+<text x="319.0" y="30" font-size="18" font-weight="700" text-anchor="middle" fill="#4a5563">Fetch</text>
+<line x1="246" y1="41" x2="392" y2="41" stroke="#b9c1cb" stroke-width="2"/>
+<text x="499.0" y="30" font-size="18" font-weight="700" text-anchor="middle" fill="#4a5563">Decode</text>
+<line x1="432" y1="41" x2="566" y2="41" stroke="#b9c1cb" stroke-width="2"/>
+<text x="602.0" y="30" font-size="18" font-weight="700" text-anchor="middle" fill="#4a5563">IB</text>
+<line x1="580" y1="41" x2="624" y2="41" stroke="#b9c1cb" stroke-width="2"/>
+<text x="712.0" y="30" font-size="18" font-weight="700" text-anchor="middle" fill="#4a5563">Rename</text>
+<line x1="640" y1="41" x2="784" y2="41" stroke="#b9c1cb" stroke-width="2"/>
+<text x="898.0" y="30" font-size="18" font-weight="700" text-anchor="middle" fill="#4a5563">Issue</text>
+<line x1="830" y1="41" x2="966" y2="41" stroke="#b9c1cb" stroke-width="2"/>
+<text x="1050.0" y="30" font-size="18" font-weight="700" text-anchor="middle" fill="#4a5563">Reg Read</text>
+<line x1="1000" y1="41" x2="1100" y2="41" stroke="#b9c1cb" stroke-width="2"/>
+<text x="1254.0" y="30" font-size="18" font-weight="700" text-anchor="middle" fill="#4a5563">Execute / Memory</text>
+<line x1="1134" y1="41" x2="1374" y2="41" stroke="#b9c1cb" stroke-width="2"/>
+<text x="1499.0" y="30" font-size="18" font-weight="700" text-anchor="middle" fill="#4a5563">Commit</text>
+<line x1="1424" y1="41" x2="1574" y2="41" stroke="#b9c1cb" stroke-width="2"/>
+<text x="258" y="76" font-size="16" font-weight="700" text-anchor="start" fill="#6d7683">Memory System</text>
+<rect x="400" y="68" width="160" height="38" rx="6" fill="#ffffff" stroke="#6d7683" stroke-width="1.5"/>
+<text x="480.0" y="92.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">L2 Cache ×2</text>
+<rect x="572" y="68" width="110" height="38" rx="6" fill="#ffffff" stroke="#6d7683" stroke-width="1.5"/>
+<text x="627.0" y="92.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">L2 TLB</text>
+<rect x="694" y="68" width="170" height="38" rx="6" fill="#ffffff" stroke="#6d7683" stroke-width="1.5"/>
+<text x="779.0" y="92.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Page Table Walker</text>
+<rect x="876" y="68" width="100" height="38" rx="6" fill="#ffffff" stroke="#6d7683" stroke-width="1.5"/>
+<text x="926.0" y="92.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">PMP / PMA</text>
+<rect x="988" y="68" width="130" height="38" rx="6" fill="#ffffff" stroke="#6d7683" stroke-width="1.5"/>
+<text x="1053.0" y="92.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">L2 Prefetcher</text>
+<rect x="1130" y="68" width="120" height="38" rx="6" fill="#ffffff" stroke="#6d7683" stroke-width="1.5"/>
+<text x="1190.0" y="92.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">ACE Master</text>
+<rect x="1262" y="68" width="130" height="38" rx="6" fill="#ffffff" stroke="#6d7683" stroke-width="1.5"/>
+<text x="1327.0" y="92.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">AXI IO Master</text>
+<text x="131.0" y="178" font-size="16" font-weight="700" text-anchor="middle" fill="#3d7f9f">Fetch Scheduler (SMT2)</text>
+<rect x="50" y="188" width="162" height="28" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="131.0" y="207.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">S1 Predictor</text>
+<rect x="50" y="221" width="162" height="28" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="131.0" y="240.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">S1 RAS</text>
+<rect x="50" y="254" width="162" height="28" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="131.0" y="273.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Loop Predictor</text>
+<rect x="50" y="287" width="162" height="28" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="131.0" y="306.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Restart Cache</text>
+<text x="131.0" y="362" font-size="16" font-weight="700" text-anchor="middle" fill="#3d7f9f">Branch Predictor</text>
+<rect x="50" y="372" width="36" height="28" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="68.0" y="391.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">A</text>
+<rect x="92" y="372" width="36" height="28" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="110.0" y="391.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">B</text>
+<polyline points="86,386 92,386" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<rect x="134" y="372" width="36" height="28" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="152.0" y="391.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">M</text>
+<polyline points="128,386 134,386" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<rect x="176" y="372" width="36" height="28" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="194.0" y="391.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">C</text>
+<polyline points="170,386 176,386" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<rect x="50" y="412" width="126" height="35" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="113.0" y="435.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">BTB</text>
+<polyline points="176,429.5 188,429.5" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<rect x="50" y="455" width="126" height="35" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="113.0" y="478.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">TAGE ×8</text>
+<polyline points="176,472.5 188,472.5" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<rect x="50" y="498" width="126" height="35" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="113.0" y="521.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">SC</text>
+<polyline points="176,515.5 188,515.5" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<rect x="50" y="541" width="126" height="35" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="113.0" y="564.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">ITTAGE ×4</text>
+<polyline points="176,558.5 188,558.5" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<rect x="50" y="584" width="126" height="35" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="113.0" y="607.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">RAS</text>
+<polyline points="176,601.5 188,601.5" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<rect x="50" y="627" width="126" height="35" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="113.0" y="650.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Checkpoints</text>
+<polyline points="176,644.5 188,644.5" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<path d="M188,414 L212,434 L212,642 L188,662 Z" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="200" y="543" font-size="15" font-weight="600" text-anchor="middle" fill="#1d2733">S3</text>
+<polyline points="131,326 131,340" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<rect x="36" y="692" width="190" height="50" rx="6" fill="#dcecf5" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="131.0" y="722.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">BPU Training</text>
+<polyline points="131,692 131,678" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<text x="319.0" y="178" font-size="16" font-weight="700" text-anchor="middle" fill="#3d7f9f">Fetch / L1I</text>
+<rect x="258" y="190" width="122" height="44" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="319.0" y="217.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Fetch Slots</text>
+<rect x="258" y="243" width="122" height="44" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="319.0" y="270.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">I-TLB ×2</text>
+<rect x="258" y="296" width="122" height="44" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="319.0" y="323.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Way Predictor</text>
+<rect x="258" y="349" width="122" height="44" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="319.0" y="376.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">L1 I-Cache</text>
+<rect x="258" y="402" width="122" height="44" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="319.0" y="429.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Miss Slots</text>
+<rect x="246" y="500" width="146" height="242" rx="6" fill="#dcecf5" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="319.0" y="617.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Fetch Target</text>
+<text x="319.0" y="636.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Queue (FTQ)</text>
+<polyline points="226,200 244,200" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="212,543 244,543" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="319,156 319,120" fill="none" stroke="#7a57a8" stroke-width="1.9" marker-end="url(#m)" marker-start="url(#m)"/>
+<text x="499.0" y="178" font-size="16" font-weight="700" text-anchor="middle" fill="#3d7f9f">Decoder</text>
+<rect x="444" y="190" width="110" height="74" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="499.0" y="223.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">F</text>
+<text x="499.0" y="242.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Capture</text>
+<rect x="444" y="290" width="110" height="74" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="499.0" y="323.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">P</text>
+<text x="499.0" y="342.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Predecode</text>
+<rect x="444" y="390" width="110" height="130" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="499.0" y="451.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Instruction</text>
+<text x="499.0" y="470.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Queue</text>
+<rect x="444" y="546" width="110" height="74" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="499.0" y="579.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">D</text>
+<text x="499.0" y="598.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Decode</text>
+<rect x="444" y="646" width="110" height="80" rx="6" fill="#ffffff" stroke="#3d7f9f" stroke-width="1.5"/>
+<text x="499.0" y="682.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Verdict</text>
+<text x="499.0" y="701.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Gate</text>
+<polyline points="499,264 499,288" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="499,364 499,388" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="499,520 499,544" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="499,620 499,644" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="392,227 402,227" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="417,227 442,227" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="392,686 442,686" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<rect x="580" y="158" width="44" height="584" rx="6" fill="#fbeccf" stroke="#b07a24" stroke-width="1.7"/>
+<text x="602" y="450" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733" transform="rotate(-90 602 450)" dy="5.5">Instruction Buffer</text>
+<polyline points="566,400 578,400" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="624,400 638,400" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<text x="712.0" y="178" font-size="16" font-weight="700" text-anchor="middle" fill="#b07a24">Rename R1 → R2</text>
+<rect x="650" y="190" width="124" height="58" rx="6" fill="#ffffff" stroke="#b07a24" stroke-width="1.5"/>
+<text x="712.0" y="224.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">R1 Allocate</text>
+<rect x="650" y="259" width="124" height="58" rx="6" fill="#ffffff" stroke="#b07a24" stroke-width="1.5"/>
+<text x="712.0" y="293.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">Map Table</text>
+<rect x="650" y="328" width="124" height="58" rx="6" fill="#ffffff" stroke="#b07a24" stroke-width="1.5"/>
+<text x="712.0" y="362.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">Checkpoints</text>
+<rect x="650" y="397" width="124" height="58" rx="6" fill="#ffffff" stroke="#b07a24" stroke-width="1.5"/>
+<text x="712.0" y="431.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">Free List</text>
+<rect x="650" y="466" width="124" height="58" rx="6" fill="#ffffff" stroke="#b07a24" stroke-width="1.5"/>
+<text x="712.0" y="500.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">Store Sets</text>
+<rect x="650" y="535" width="124" height="58" rx="6" fill="#ffffff" stroke="#b07a24" stroke-width="1.5"/>
+<text x="712.0" y="569.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">Mem Renaming</text>
+<rect x="650" y="604" width="124" height="58" rx="6" fill="#ffffff" stroke="#b07a24" stroke-width="1.5"/>
+<text x="712.0" y="638.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">LQ / SQ Credits</text>
+<rect x="650" y="673" width="124" height="58" rx="6" fill="#ffffff" stroke="#b07a24" stroke-width="1.5"/>
+<text x="712.0" y="707.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">R2 Dispatch</text>
+<polyline points="712,248 712,257" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="712,158 712,138 1499,138 1499,156" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="774,702 794,702" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<text x="832" y="178" font-size="16" font-weight="700" text-anchor="start" fill="#4a69ac">Integer Pair A</text>
+<rect x="830" y="186" width="136" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="898.0" y="212.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">IQ 0  (×2)</text>
+<rect x="1000" y="186" width="100" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="1050.0" y="212.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">RF 0</text>
+<rect x="1134" y="186" width="138" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="1203.0" y="212.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">ALU / BR ×2</text>
+<rect x="1282" y="186" width="92" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="1328.0" y="212.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">MUL / DIV</text>
+<polyline points="1272,207 1280,207" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="809,207 828,207" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="966,207 975,207" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="990,207 998,207" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1100,207 1109,207" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="1124,207 1132,207" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1374,207 1396,207" fill="none" stroke="#3f8a4a" stroke-width="1.9" marker-end="url(#g)"/>
+<rect x="830" y="234" width="136" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="898.0" y="260.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">IQ 1  (×2)</text>
+<rect x="1000" y="234" width="100" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="1050.0" y="260.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">RF 1</text>
+<rect x="1134" y="234" width="138" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="1203.0" y="260.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">ALU / BR ×2</text>
+<rect x="1282" y="234" width="92" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="1328.0" y="260.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">MUL / DIV</text>
+<polyline points="1272,255 1280,255" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="809,255 828,255" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="966,255 975,255" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="990,255 998,255" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1100,255 1109,255" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="1124,255 1132,255" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1374,255 1396,255" fill="none" stroke="#3f8a4a" stroke-width="1.9" marker-end="url(#g)"/>
+<text x="832" y="332" font-size="16" font-weight="700" text-anchor="start" fill="#4a69ac">Integer Pair B</text>
+<rect x="830" y="340" width="136" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="898.0" y="366.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">IQ 2  (×2)</text>
+<rect x="1000" y="340" width="100" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="1050.0" y="366.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">RF 2</text>
+<rect x="1134" y="340" width="138" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="1203.0" y="366.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">ALU / BR ×2</text>
+<rect x="1282" y="340" width="92" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="1328.0" y="366.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">MUL / DIV</text>
+<polyline points="1272,361 1280,361" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="809,361 828,361" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="966,361 975,361" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="990,361 998,361" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1100,361 1109,361" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="1124,361 1132,361" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1374,361 1396,361" fill="none" stroke="#3f8a4a" stroke-width="1.9" marker-end="url(#g)"/>
+<rect x="830" y="388" width="136" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="898.0" y="414.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">IQ 3  (×2)</text>
+<rect x="1000" y="388" width="100" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="1050.0" y="414.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">RF 3</text>
+<rect x="1134" y="388" width="138" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="1203.0" y="414.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">ALU / BR ×2</text>
+<rect x="1282" y="388" width="92" height="42" rx="6" fill="#ffffff" stroke="#4a69ac" stroke-width="1.5"/>
+<text x="1328.0" y="414.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">MUL / DIV</text>
+<polyline points="1272,409 1280,409" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="809,409 828,409" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="966,409 975,409" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="990,409 998,409" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1100,409 1109,409" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="1124,409 1132,409" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1374,409 1396,409" fill="none" stroke="#3f8a4a" stroke-width="1.9" marker-end="url(#g)"/>
+<polyline points="1396,299 898,299" fill="none" stroke="#3f8a4a" stroke-width="1.9"/>
+<polyline points="898,299 898,288" fill="none" stroke="#3f8a4a" stroke-width="1.9" marker-end="url(#g)"/>
+<polyline points="898,299 898,310" fill="none" stroke="#3f8a4a" stroke-width="1.9" marker-end="url(#g)"/>
+<polyline points="1050,299 1050,288" fill="none" stroke="#3f8a4a" stroke-width="1.9" marker-end="url(#g)"/>
+<polyline points="1050,299 1050,310" fill="none" stroke="#3f8a4a" stroke-width="1.9" marker-end="url(#g)"/>
+<rect x="1128" y="289" width="150" height="20" fill="#ffffff"/>
+<text x="1203" y="305" font-size="15.5" font-weight="600" text-anchor="middle" fill="#3f8a4a">Bypass / Wakeup</text>
+<text x="832" y="476" font-size="16" font-weight="700" text-anchor="start" fill="#4b8a50">Load / Store</text>
+<rect x="830" y="484" width="136" height="43" rx="6" fill="#ffffff" stroke="#4b8a50" stroke-width="1.5"/>
+<text x="898.0" y="511.0" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">Load Queue</text>
+<rect x="830" y="533" width="136" height="43" rx="6" fill="#ffffff" stroke="#4b8a50" stroke-width="1.5"/>
+<text x="898.0" y="560.0" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">Store Queue</text>
+<rect x="830" y="582" width="136" height="43" rx="6" fill="#ffffff" stroke="#4b8a50" stroke-width="1.5"/>
+<text x="898.0" y="609.0" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">Mem Depend</text>
+<rect x="1000" y="484" width="100" height="43" rx="6" fill="#ffffff" stroke="#4b8a50" stroke-width="1.5"/>
+<text x="1050.0" y="511.0" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">D-TLB ×4</text>
+<rect x="1000" y="533" width="100" height="43" rx="6" fill="#ffffff" stroke="#4b8a50" stroke-width="1.5"/>
+<text x="1050.0" y="560.0" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">STA ×2</text>
+<rect x="1000" y="582" width="100" height="43" rx="6" fill="#ffffff" stroke="#4b8a50" stroke-width="1.5"/>
+<text x="1050.0" y="609.0" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">STD</text>
+<rect x="1134" y="484" width="116" height="43" rx="6" fill="#ffffff" stroke="#4b8a50" stroke-width="1.5"/>
+<text x="1192.0" y="511.0" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">Load Unit ×4</text>
+<rect x="1134" y="533" width="116" height="43" rx="6" fill="#ffffff" stroke="#4b8a50" stroke-width="1.5"/>
+<text x="1192.0" y="560.0" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">STLF</text>
+<rect x="1134" y="582" width="116" height="43" rx="6" fill="#ffffff" stroke="#4b8a50" stroke-width="1.5"/>
+<text x="1192.0" y="609.0" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">MSHR / WB</text>
+<rect x="1258" y="484" width="116" height="43" rx="6" fill="#ffffff" stroke="#4b8a50" stroke-width="1.5"/>
+<text x="1316.0" y="511.0" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">L1 D-Cache</text>
+<rect x="1258" y="533" width="116" height="43" rx="6" fill="#ffffff" stroke="#4b8a50" stroke-width="1.5"/>
+<text x="1316.0" y="560.0" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">Store Buffer</text>
+<rect x="1258" y="582" width="116" height="43" rx="6" fill="#ffffff" stroke="#4b8a50" stroke-width="1.5"/>
+<text x="1316.0" y="609.0" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">L1D Prefetch</text>
+<polyline points="1203,440 1203,482" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="809,505 828,505" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1000,554 968,554" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1050,582 1050,576" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="1100,505 1109,505" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="1124,505 1132,505" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1250,505 1256,505" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="1316,533 1316,527" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="1374,496 1391,496 1391,120" fill="none" stroke="#7a57a8" stroke-width="1.9" marker-end="url(#m)" marker-start="url(#m)"/>
+<polyline points="1374,516 1396,516" fill="none" stroke="#3f8a4a" stroke-width="1.9" marker-end="url(#g)"/>
+<text x="832" y="670" font-size="16" font-weight="700" text-anchor="start" fill="#7a57a8">Floating Point</text>
+<rect x="830" y="678" width="136" height="64" rx="6" fill="#ffffff" stroke="#7a57a8" stroke-width="1.5"/>
+<text x="898.0" y="715.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">FP IQ ×4</text>
+<rect x="1000" y="678" width="100" height="64" rx="6" fill="#ffffff" stroke="#7a57a8" stroke-width="1.5"/>
+<text x="1050.0" y="715.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">FP RF</text>
+<rect x="1134" y="678" width="76" height="64" rx="6" fill="#ffffff" stroke="#7a57a8" stroke-width="1.5"/>
+<text x="1172.0" y="715.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">FMA ×2</text>
+<rect x="1216" y="678" width="76" height="64" rx="6" fill="#ffffff" stroke="#7a57a8" stroke-width="1.5"/>
+<text x="1254.0" y="706.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">FADD</text>
+<text x="1254.0" y="725.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">MISC</text>
+<rect x="1298" y="678" width="76" height="64" rx="6" fill="#ffffff" stroke="#7a57a8" stroke-width="1.5"/>
+<text x="1336.0" y="706.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">DIV</text>
+<text x="1336.0" y="725.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">SQRT</text>
+<polyline points="809,710 828,710" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="966,710 975,710" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="990,710 998,710" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1100,710 1109,710" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="1124,710 1132,710" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1374,710 1396,710" fill="none" stroke="#3f8a4a" stroke-width="1.9" marker-end="url(#g)"/>
+<polyline points="1396,767 898,767 898,756" fill="none" stroke="#3f8a4a" stroke-width="1.9" marker-end="url(#g)"/>
+<rect x="1140" y="757" width="126" height="20" fill="#ffffff"/>
+<text x="1203" y="773" font-size="15.5" font-weight="600" text-anchor="middle" fill="#3f8a4a">FP Wakeup</text>
+<text x="832" y="802" font-size="16" font-weight="700" text-anchor="start" fill="#ad4e70">Vector</text>
+<rect x="830" y="810" width="136" height="68" rx="6" fill="#ffffff" stroke="#ad4e70" stroke-width="1.5"/>
+<text x="898.0" y="840.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Vector</text>
+<text x="898.0" y="859.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Sequencer</text>
+<rect x="1000" y="810" width="100" height="68" rx="6" fill="#ffffff" stroke="#ad4e70" stroke-width="1.5"/>
+<text x="1050.0" y="849.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Vector RF</text>
+<rect x="1134" y="810" width="76" height="31" rx="6" fill="#ffffff" stroke="#ad4e70" stroke-width="1.5"/>
+<text x="1172.0" y="831.0" font-size="14.5" font-weight="600" text-anchor="middle" fill="#1d2733">VFMA ×2</text>
+<rect x="1216" y="810" width="158" height="31" rx="6" fill="#ffffff" stroke="#ad4e70" stroke-width="1.5"/>
+<text x="1295.0" y="831.0" font-size="14.5" font-weight="600" text-anchor="middle" fill="#1d2733">INT / Mask</text>
+<rect x="1134" y="847" width="100" height="31" rx="6" fill="#ffffff" stroke="#ad4e70" stroke-width="1.5"/>
+<text x="1184.0" y="868.0" font-size="14.5" font-weight="600" text-anchor="middle" fill="#1d2733">DIV / SQRT</text>
+<rect x="1240" y="847" width="66" height="31" rx="6" fill="#ffffff" stroke="#ad4e70" stroke-width="1.5"/>
+<text x="1273.0" y="868.0" font-size="14.5" font-weight="600" text-anchor="middle" fill="#1d2733">Permute</text>
+<rect x="1312" y="847" width="62" height="31" rx="6" fill="#ffffff" stroke="#ad4e70" stroke-width="1.5"/>
+<text x="1343.0" y="868.0" font-size="14.5" font-weight="600" text-anchor="middle" fill="#1d2733">Reduce</text>
+<polyline points="809,844 828,844" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="966,844 975,844" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="990,844 998,844" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1100,844 1109,844" fill="none" stroke="#2f3b48" stroke-width="1.9"/>
+<polyline points="1124,844 1132,844" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1374,844 1396,844" fill="none" stroke="#3f8a4a" stroke-width="1.9" marker-end="url(#g)"/>
+<rect x="1424" y="158" width="150" height="330" rx="6" fill="#e7e9ed" stroke="#5c6573" stroke-width="1.5"/>
+<text x="1499.0" y="319.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Reorder</text>
+<text x="1499.0" y="338.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Buffer (ROB)</text>
+<rect x="1424" y="504" width="150" height="110" rx="6" fill="#e7e9ed" stroke="#5c6573" stroke-width="1.5"/>
+<text x="1499.0" y="564.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Retire</text>
+<rect x="1424" y="630" width="150" height="110" rx="6" fill="#e7e9ed" stroke="#5c6573" stroke-width="1.5"/>
+<text x="1499.0" y="690.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">CSR / Trap</text>
+<rect x="1424" y="756" width="150" height="134" rx="6" fill="#e7e9ed" stroke="#5c6573" stroke-width="1.5"/>
+<text x="1499.0" y="819.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Architectural</text>
+<text x="1499.0" y="838.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">State</text>
+<polyline points="1411,300 1422,300" fill="none" stroke="#3f8a4a" stroke-width="1.9" marker-end="url(#g)"/>
+<polyline points="1499,488 1499,502" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<polyline points="1424,554 1376,554" fill="none" stroke="#2f3b48" stroke-width="1.9" marker-end="url(#d)"/>
+<rect x="36" y="912" width="190" height="110" rx="6" fill="#ffffff" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="131.0" y="963.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">PC Select</text>
+<text x="131.0" y="982.0" font-size="16" font-weight="600" text-anchor="middle" fill="#1d2733">Recovery</text>
+<ellipse cx="319" cy="930" rx="66" ry="15" fill="#ffffff" stroke="#c0392b" stroke-width="1.7"/>
+<text x="319" y="935.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">S3 Override</text>
+<ellipse cx="499" cy="954" rx="74" ry="15" fill="#ffffff" stroke="#c0392b" stroke-width="1.7"/>
+<text x="499" y="959.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">Decode Repair</text>
+<ellipse cx="1040" cy="978" rx="66" ry="15" fill="#ffffff" stroke="#c0392b" stroke-width="1.7"/>
+<text x="1040" y="983.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">Mispredict</text>
+<ellipse cx="1499" cy="1004" rx="80" ry="15" fill="#ffffff" stroke="#c0392b" stroke-width="1.7"/>
+<text x="1499" y="1009.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#1d2733">Trap / Replay</text>
+<polyline points="319,742 319,913" fill="none" stroke="#c0392b" stroke-width="1.9" stroke-dasharray="7 5" marker-end="url(#r)"/>
+<polyline points="253,930 228,930" fill="none" stroke="#c0392b" stroke-width="1.9" stroke-dasharray="7 5" marker-end="url(#r)"/>
+<polyline points="499,742 499,937" fill="none" stroke="#c0392b" stroke-width="1.9" stroke-dasharray="7 5" marker-end="url(#r)"/>
+<polyline points="425,954 228,954" fill="none" stroke="#c0392b" stroke-width="1.9" stroke-dasharray="7 5" marker-end="url(#r)"/>
+<polyline points="1129,207 1129,978 1108,978" fill="none" stroke="#c0392b" stroke-width="1.9" stroke-dasharray="7 5" marker-end="url(#r)"/>
+<polyline points="974,978 228,978" fill="none" stroke="#c0392b" stroke-width="1.9" stroke-dasharray="7 5" marker-end="url(#r)"/>
+<polyline points="1499,890 1499,987" fill="none" stroke="#c0392b" stroke-width="1.9" stroke-dasharray="7 5" marker-end="url(#r)"/>
+<polyline points="1419,1004 228,1004" fill="none" stroke="#c0392b" stroke-width="1.9" stroke-dasharray="7 5" marker-end="url(#r)"/>
+<polyline points="712,978 712,744" fill="none" stroke="#c0392b" stroke-width="1.9" stroke-dasharray="7 5" marker-end="url(#r)"/>
+<text x="703" y="860" font-size="15.5" font-weight="600" text-anchor="end" fill="#c0392b">RAT Restore</text>
+<polyline points="36,966 22,966 22,200 34,200" fill="none" stroke="#c0392b" stroke-width="1.9" stroke-dasharray="7 5" marker-end="url(#r)"/>
+<polyline points="1574,560 1588,560 1588,1042 9,1042 9,717 34,717" fill="none" stroke="#3f8a4a" stroke-width="1.9" marker-end="url(#g)"/>
+</svg>
