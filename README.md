@@ -24,6 +24,24 @@ NEO CPU 是一款以 SystemVerilog 設計的高效能 64-bit RISC-V 處理器核
 
 ![NEO CPU block diagram](docs/block_diagram.svg)
 
+## Instruction Set Support
+
+**RV64GCBVH**（浮點與向量需設定 `FP=1`）
+
+| Category | Extensions |
+|---|---|
+| Base | RV64I, Zicsr, Zifencei, Zicntr, Zihpm |
+| Multiply / Atomic | M, A |
+| Compressed | C, Zcb |
+| Bit Manipulation / Conditional | B (Zba, Zbb, Zbs), Zicond |
+| Floating Point | F, D, Zfh, Zfa |
+| Vector | V 1.0, Zvfh, Zvbb, Zvkt |
+| Cache Management | Zicbom, Zicboz |
+| Virtual Memory | Sv39, Sv48, Svnapot, Svpbmt, Svinval, Svade, Svadu |
+| Hypervisor | H (Sv39x4, Sv48x4) |
+| Privileged | M / S / U, Sstc, Sscofpmf, Smepmp |
+
+
 ## Key Features
 
 - 8-wide 超純量亂序執行架構
