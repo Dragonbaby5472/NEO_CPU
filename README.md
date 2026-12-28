@@ -1,4 +1,4 @@
-# NEO CPU
+
 
 NEO CPU 是一款以 SystemVerilog 設計的高效能 64-bit RISC-V 處理器核心，採用超純量亂序執行架構，支援 SMT2、浮點與向量運算。
 
@@ -15,15 +15,7 @@ NEO CPU 是一款以 SystemVerilog 設計的高效能 64-bit RISC-V 處理器核
 | Coherent Memory Interface | AMBA ACE |
 | Peripheral Interface | AMBA AXI4 |
 
-```mermaid
-flowchart LR
-    IF[Instruction Frontend] --> EX[Out-of-Order Execution]
-    EX --> RT[Retirement]
-    EX <--> MEM[Memory Subsystem]
-    MEM <--> BUS[System Interconnect]
-```
-
-*Conceptual overview; not a block-level description of the implementation.*
+<img width="1600" height="1060" alt="block_diagram" src="https://github.com/user-attachments/assets/1af1df1b-c4de-4be6-b4ed-b3844430bd88" />
 
 ## Performance
 
@@ -33,21 +25,6 @@ flowchart LR
 
 CoreMark 成績來自完整開發版本的整核 RTL 模擬，迭代次數為 16 次。
 
-## RTL Source Examples
-
-本 repository 提供由 NEO CPU 設計整理出的部分通用 SystemVerilog 模組，供研究成果與 RTL coding style 展示。
-
-| Source | Description |
-|---|---|
-| `neo_rv_mux2.sv` | Valid/ready two-input merge |
-| `neo_rv_fifo.sv` | Parameterized flow-control FIFO |
-| `neo_rr_select.sv` | Circular priority selector |
-| `neo_sram.sv` | Behavioral memory models |
-| `neo_rf_1r1w.sv` | Parameterized register-file RAM |
-| `neo_amo_math_pkg.sv` | RISC-V atomic arithmetic helper |
-| `neo_rv_channel_checker.sv` | SystemVerilog Assertions for flow control |
-
-公開版本為獨立 RTL 範例，並非完整 CPU source release；不包含完整核心整合及供整核合成或模擬的建置環境。上述效能與 Linux Demo 均來自完整開發版本。
 
 ## Linux Demo
 
@@ -57,7 +34,9 @@ CoreMark 成績來自完整開發版本的整核 RTL 模擬，迭代次數為 16
 
 > 影片為完整開發版本 RTL 模擬錄製結果，經過加速播放。
 
-https://github.com/user-attachments/assets/eb6cf3cc-1aa2-45bf-ba42-a48cf11fccc6
+https://github.com/user-attachments/assets/58e6a674-1307-473a-96fe-0b0e0b12c7d8
+
+
 
 ## Author
 
